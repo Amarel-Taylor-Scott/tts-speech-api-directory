@@ -1,4 +1,4 @@
-"""TTS & Speech API Directory — CLI.
+"""TTS & Speech API Directory: CLI.
 
 Search, filter, and export a curated registry of TTS / STT / realtime voice
 services and models, and regenerate the README from it.

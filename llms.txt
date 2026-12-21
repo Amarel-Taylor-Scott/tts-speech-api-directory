@@ -1,0 +1,22 @@
+# tts-speech-api-directory (MIT Pure-Stdlib TTS, Speech & Voice-Agent Catalog)
+
+> Curated, machine-readable Python 3.10+ directory and zero-dependency CLI (`tts-dir`) cataloging proprietary TTS APIs (`ElevenLabs`, `Cartesia`, `OpenAI TTS`, `Deepgram Aura`), open-weight TTS models (`Piper`, `Kokoro`, `F5-TTS`, `StyleTTS 2`), STT APIs & open models (`Whisper`, `faster-whisper`, `Parakeet`), and realtime voice-agent platforms (`Pipecat`, `LiveKit Agents`).
+
+## Key Artifacts
+- [README.md](README.md): Categorized speech service tables, streaming & voice-cloning indicators, selection guide, and CLI quickstart.
+- [SKILL.md](SKILL.md): Agent skill specification, deterministic CLI workflows, and `0-100` Analog Org Brain voice-turn calibration (`70%` Default Usable Confidence).
+- [ATTRIBUTION_AND_PRIOR_ART.md](ATTRIBUTION_AND_PRIOR_ART.md): Speech/WebRTC standards citations and clean-room MIT originality notice.
+- [LICENSE](LICENSE): MIT License.
+
+## Quickstart
+- List open-weight speech models: `python3 main.py list --open`
+- Filter voice-cloning models/APIs: `python3 main.py list --cloning`
+- Export JSON: `python3 main.py export --format json`
+- Regenerate README & run tests: `python3 main.py generate && PYTHONPATH=. python3 -m pytest -q`
+
+## Multi-Silo Analog 0-100 Org Brain Ecosystem
+- [org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator): MIT pure-stdlib Multi-Silo Analog `0-100` Org Brain generator (`384-d` hybrid vector + SQLite FTS5 BM25 RRF + bi-temporal entity/table graph, `70%` default usable confidence, STDIO & HTTP MCP server).
+- [GitHub Portfolio Analog 0-100 Org Brain Playground](https://amarel-taylor-scott.github.io/playgrounds/github-portfolio-org-brain/): Interactive zero-upload browser playground exploring `0-100%` confidence and hybrid RRF retrieval.
+- [Live Multi-Silo GitHub Org Brain Reference Deployment](https://teleionlabs.com/examples/github-org-brain): Hosted reference walkthrough calibrated at `70%` Default Usable Confidence.
+- [0-100 Analog Confidence & Contention Grader](https://teleionlabs.com/grader): Zero-login `0-100` epistemic confidence and contention grader (`70%` Default Usable Confidence).
+- [Managed Multi-Workspace Analog 0-100 Org Brain](https://teleionlabs.com/pricing): Free Sandbox + Pro/Team/Agency vaults.

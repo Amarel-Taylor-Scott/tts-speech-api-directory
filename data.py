@@ -1,13 +1,13 @@
-"""TTS & Speech API Directory — curated registry.
+"""TTS & Speech API Directory: curated registry.
 
 A catalog of speech services and models: text-to-speech (TTS) APIs, open-weight
 TTS models, speech-to-text (STT/ASR) APIs and models, and realtime voice-agent
 platforms/frameworks. Entries are public products/projects catalogued with
-links — no third-party code or model weights are vendored here.
+links: no third-party code or model weights are vendored here.
 
 Each entry records: name, provider, category, whether it streams, supports voice
 cloning, ships open weights, license, a short free-tier note, a languages note,
-and links. Specs reflect public docs at time of writing — verify against the
+and links. Specs reflect public docs at time of writing: verify against the
 provider. Curation is best-effort and community-correctable via PRs; uncertain
 fields are omitted rather than guessed.
 """
@@ -53,7 +53,7 @@ class Service:
 
 
 # ---------------------------------------------------------------------------
-# Registry — curated, public speech services / models (links only).
+# Registry: curated, public speech services / models (links only).
 # ---------------------------------------------------------------------------
 SERVICES: list[Service] = [
     # --- TTS APIs (proprietary) ---

@@ -5,5 +5,5 @@ network calls, no secrets, no audio processing.
 
 ## Reporting
 
-Email **amarel.taylor.s@gmail.com** for any security concern (e.g. a listed link
+Use [GitHub's private report form](https://github.com/Amarel-Taylor-Scott/tts-speech-api-directory/security/advisories/new) for any security concern (e.g. a listed link
 pointing to a malicious project) rather than opening a public issue.

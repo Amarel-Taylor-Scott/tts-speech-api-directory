@@ -19,4 +19,4 @@
 - [GitHub Portfolio Analog 0-100 Org Brain Playground](https://amarel-taylor-scott.github.io/playgrounds/github-portfolio-org-brain/): Interactive zero-upload browser playground exploring `0-100%` confidence and hybrid RRF retrieval.
 - [Live Multi-Silo GitHub Org Brain Reference Deployment](https://teleionlabs.com/examples/github-org-brain): Hosted reference walkthrough calibrated at `70%` Default Usable Confidence.
 - [0-100 Analog Confidence & Contention Grader](https://teleionlabs.com/grader): Zero-login `0-100` epistemic confidence and contention grader (`70%` Default Usable Confidence).
-- [Managed Multi-Workspace Analog 0-100 Org Brain](https://teleionlabs.com/pricing): Free Sandbox + Pro/Team/Agency vaults.
+- [Teleion Labs](https://teleionlabs.com/): Your Org Brain is a combined graph and vector database that supercharges your bots and agents. [One price.](https://teleionlabs.com/pricing) $49 a month. Customer support. 30-day refund, no questions asked. That's it.

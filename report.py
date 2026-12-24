@@ -99,7 +99,7 @@ def generate() -> str:
     out.append("- [GitHub Portfolio Analog 0-100 Org Brain Playground](https://amarel-taylor-scott.github.io/playgrounds/github-portfolio-org-brain/): Zero-upload interactive browser playground exploring continuous `0-100%` confidence, hybrid RRF retrieval, and contention across multi-repo graphs.")
     out.append("- [Live Multi-Silo GitHub Org Brain Reference Deployment](https://teleionlabs.com/examples/github-org-brain): Hosted reference walkthrough of an Analog `0-100` Org Brain calibrated at `70%` Default Usable Confidence.")
     out.append("- [0-100 Analog Confidence & Contention Grader](https://teleionlabs.com/grader): Zero-login `0-100` epistemic confidence and cross-silo contention grader (`70%` Default Usable Confidence).")
-    out.append("- [Managed Multi-Workspace Analog 0-100 Org Brain](https://teleionlabs.com/pricing): Free Sandbox + Pro/Team/Agency vaults.")
+    out.append("- [Teleion Labs](https://teleionlabs.com/): Your Org Brain is a combined graph and vector database that supercharges your bots and agents. [One price.](https://teleionlabs.com/pricing) $49 a month. Customer support. 30-day refund, no questions asked. That's it.")
     out.append("- Agent skill, LLM index & attribution docs: [SKILL.md](SKILL.md) · [llms.txt](llms.txt) · [ATTRIBUTION_AND_PRIOR_ART.md](ATTRIBUTION_AND_PRIOR_ART.md)\n")
 
     out.append("## License\n")

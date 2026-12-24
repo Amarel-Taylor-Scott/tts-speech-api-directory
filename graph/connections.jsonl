@@ -1,0 +1,29 @@
+{"from": "github:Amarel-Taylor-Scott/tts-speech-api-directory", "to": "github:2noise/chattts", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/tts-speech-api-directory", "to": "github:Amarel-Taylor-Scott/org-brain-generator", "kind": "related_to", "strength": 90, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/tts-speech-api-directory", "to": "github:alphacep/vosk-api", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/tts-speech-api-directory", "to": "github:coqui-ai/tts", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/tts-speech-api-directory", "to": "github:fishaudio/fish-speech", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/tts-speech-api-directory", "to": "github:huggingface/distil-whisper", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/tts-speech-api-directory", "to": "github:huggingface/parler-tts", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/tts-speech-api-directory", "to": "github:livekit/agents", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/tts-speech-api-directory", "to": "github:m-bain/whisperx", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/tts-speech-api-directory", "to": "github:myshell-ai/melotts", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/tts-speech-api-directory", "to": "github:nvidia/nemo", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/tts-speech-api-directory", "to": "github:openai/whisper", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/tts-speech-api-directory", "to": "github:pipecat-ai/pipecat", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/tts-speech-api-directory", "to": "github:rany2/edge-tts", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/tts-speech-api-directory", "to": "github:rhasspy/piper", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/tts-speech-api-directory", "to": "github:sesameailabs/csm", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/tts-speech-api-directory", "to": "github:suno-ai/bark", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/tts-speech-api-directory", "to": "github:swivid/f5-tts", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/tts-speech-api-directory", "to": "github:systran/faster-whisper", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/tts-speech-api-directory", "to": "github:usefulsensors/moonshine", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/tts-speech-api-directory", "to": "github:yl4579/styletts2", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/tts-speech-api-directory/README.md#at-a-glance", "to": "github:Amarel-Taylor-Scott/tts-speech-api-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/tts-speech-api-directory/README.md#choosing-one-rules-of-thumb", "to": "github:Amarel-Taylor-Scott/tts-speech-api-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/tts-speech-api-directory/README.md#multi-silo-analog-0-100-org-brain-pipeline--ecosystem", "to": "github:Amarel-Taylor-Scott/tts-speech-api-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/tts-speech-api-directory/SKILL.md", "to": "github:Amarel-Taylor-Scott/tts-speech-api-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/tts-speech-api-directory/data.py", "to": "github:Amarel-Taylor-Scott/tts-speech-api-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/tts-speech-api-directory/main.py", "to": "github:Amarel-Taylor-Scott/tts-speech-api-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/tts-speech-api-directory/report.py", "to": "github:Amarel-Taylor-Scott/tts-speech-api-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/tts-speech-api-directory/tests", "to": "github:Amarel-Taylor-Scott/tts-speech-api-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
